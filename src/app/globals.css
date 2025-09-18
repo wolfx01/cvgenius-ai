@@ -24,3 +24,13 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Prevent translation of brand elements */
+[translate="no"] {
+  font-family: 'Arial', sans-serif !important;
+}
+
+/* Better Arabic font support */
+body {
+  font-family: 'Segoe UI', 'Tahoma', 'Arial', sans-serif;
+}
